@@ -1,0 +1,14 @@
+{
+  "_note": "阿里云百炼 OpenAI 兼容接口示例：base_url 填 https://dashscope.aliyuncs.com/compatible-mode/v1，model 填 deepseek-v4.1-flash；api_key 保持为空，请勿把真实密钥写入本文件或提交到 git。",
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "batch_size": 20,
+  "auto_submit": false,
+  "ignore_courses": [
+    "大学英语"
+  ],
+  "include_makeup": true,
+  "temperature": 0.1,
+  "timeout_sec": 60
+}
